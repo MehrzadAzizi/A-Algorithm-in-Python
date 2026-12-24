@@ -115,7 +115,7 @@ int main() {
         }
         cout << endl;
     } else {
-        cout << " 1.No path found.\n";
+        cout << " 1.No path found..\n";
     }
 
     return 0;
